@@ -1,0 +1,21 @@
+17:44:13.303 [ApplicationImpl pooled thread 167] INFO  c.b.l.BrowserStackRunExtension - junit
+17:44:13.303 [ApplicationImpl pooled thread 167] INFO  com.browserstack.utils.Helpers - null
+17:44:13.304 [ApplicationImpl pooled thread 167] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:45:25.028 [ApplicationImpl pooled thread 166] INFO  c.b.l.BrowserStackRunExtension - junit
+17:45:25.028 [ApplicationImpl pooled thread 166] INFO  com.browserstack.utils.Helpers - null
+17:45:25.029 [ApplicationImpl pooled thread 166] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:48:00.033 [ApplicationImpl pooled thread 185] INFO  c.b.l.BrowserStackRunExtension - junit
+17:48:00.035 [ApplicationImpl pooled thread 185] INFO  com.browserstack.utils.Helpers - null
+17:48:00.036 [ApplicationImpl pooled thread 185] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:53:15.971 [ApplicationImpl pooled thread 190] INFO  c.b.l.BrowserStackRunExtension - junit
+17:53:15.973 [ApplicationImpl pooled thread 190] INFO  com.browserstack.utils.Helpers - null
+17:53:15.973 [ApplicationImpl pooled thread 190] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:57:53.800 [ApplicationImpl pooled thread 190] INFO  c.b.l.BrowserStackRunExtension - junit
+17:57:53.803 [ApplicationImpl pooled thread 190] INFO  com.browserstack.utils.Helpers - null
+17:57:53.804 [ApplicationImpl pooled thread 190] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+18:00:39.937 [ApplicationImpl pooled thread 199] INFO  c.b.l.BrowserStackRunExtension - junit
+18:00:39.937 [ApplicationImpl pooled thread 199] INFO  com.browserstack.utils.Helpers - null
+18:00:39.939 [ApplicationImpl pooled thread 199] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+18:01:19.260 [ApplicationImpl pooled thread 195] INFO  c.b.l.BrowserStackRunExtension - junit
+18:01:19.261 [ApplicationImpl pooled thread 195] INFO  com.browserstack.utils.Helpers - null
+18:01:19.262 [ApplicationImpl pooled thread 195] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
